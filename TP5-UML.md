@@ -40,7 +40,7 @@ Email est associé à FichierJoint, qui représente les fichiers attaché
 - La relation entre Email et FichierJoint est une association normale car les fichiers attachés ne sont pas nécessaires à tous les emails.
 ## Diagramme UML : Classe et ses relations
 Ce diagramme illustre une organisation en classe (éducation).
-![Capture d'écran 2025-01-03 000523](https://github.com/user-attachments/assets/2256dc1d-3d05-4517-8f75-26d048094749)
+![Capture d'écran 2025-01-03 004410](https://github.com/user-attachments/assets/5cc7feaf-45ca-4856-82c1-dc1b49df1db8)
 ### Classes et relations
 - Classe contient des élèves (Eleve) et un professeur (Professeur).
 - Un professeur est unique pour chaque classe (1..1).

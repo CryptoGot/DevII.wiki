@@ -56,7 +56,7 @@ Ce diagramme illustre une organisation en classe (éducation).
 Les diagrammes UML ont été traduits en classes Python avec les relations et cardinalités respectées.
 [lien vers le code animal]()
 [lien vers le code animal]()
-[lien vers le code animal]()
+[lien vers le code Classe](https://github.com/CryptoGot/DevII/blob/main/DevII/TP5/Classe.py)
 ## Points clés :
 - Héritage : Utilisé pour Animal, Carnivore, et Herbivore.
 - Composition : Implémentée pour les parties d’un animal (Tête, Corps, Membres) et pour l’association entre Eleve et DossierPersonnel.

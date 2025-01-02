@@ -61,4 +61,6 @@ Les diagrammes UML ont été traduits en classes Python avec les relations et ca
 - Héritage : Utilisé pour Animal, Carnivore, et Herbivore.
 - Composition : Implémentée pour les parties d’un animal (Tête, Corps, Membres) et pour l’association entre Eleve et DossierPersonnel.
 - Cardinalités : Respectées grâce à des validations dans les constructeurs ou lors de l'ajout d'éléments (exemple : limiter à 30 élèves par classe).
+## Vidéo
+[lien vers la vidéo](https://ephec-my.sharepoint.com/:v:/g/personal/he202289_students_ephec_be/EfA2UPwhMuhOiCugQvgUr9cBvSYEHxyOQnlHXo5dOFXXjw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=dtS4Px)
 

@@ -53,10 +53,10 @@ Ce diagramme illustre une organisation en classe (éducation).
 - Ce modèle met l'accent sur la composition pour refléter le lien fort entre une classe et ses membres (élèves, professeur).
 - La cardinalité limite le nombre d’élèves, rendant le modèle réaliste.
 ## Implémentation en Python
-Les diagrammes UML ont été traduits en classes Python avec les relations et cardinalités respectées.
-[lien vers le code animal]()
-[lien vers le code animal]()
-[lien vers le code Classe](https://github.com/CryptoGot/DevII/blob/main/DevII/TP5/Classe.py)
+Les diagrammes UML ont été traduits en classes Python avec les relations et cardinalités respectées.  
+[lien vers le code animal](https://github.com/CryptoGot/DevII/blob/main/DevII/TP5/animal.py)  
+[lien vers le code animal](https://github.com/CryptoGot/DevII/blob/main/DevII/TP5/animal.py)  
+[lien vers le code Classe](https://github.com/CryptoGot/DevII/blob/main/DevII/TP5/Classe.py)  
 ## Points clés :
 - Héritage : Utilisé pour Animal, Carnivore, et Herbivore.
 - Composition : Implémentée pour les parties d’un animal (Tête, Corps, Membres) et pour l’association entre Eleve et DossierPersonnel.

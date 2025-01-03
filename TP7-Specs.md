@@ -18,4 +18,4 @@ Cette documentation détaille l'implémentation de la classe `Fraction` dans le 
 ## Code test
 [lien vers le code test](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/main.py)
 ## Vidéo
-[lien vers la vidéo démonstration](./fraction.py)
+[lien vers la vidéo démonstration](https://ephec-my.sharepoint.com/:v:/g/personal/he202289_students_ephec_be/EWEJTM3p1htNlHriWHPDGYEBhuAiN9crbXxHZC_PAy-DKw?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=FX0euF)

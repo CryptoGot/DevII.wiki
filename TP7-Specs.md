@@ -12,7 +12,7 @@ Cette documentation détaille l'implémentation de la classe `Fraction` dans le 
   - Respect des règles PEP8.
   - Ajout d'une gestion robuste des cas limites.
 ## Classe spécifiée
-[lien vers les specs](./fractions_spec.md)
+[lien vers les specs](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/fraction.py)
 ## Classe implémentée
 [lien vers l implémentation](./fraction.py)
 ## Code test

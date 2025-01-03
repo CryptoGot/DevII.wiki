@@ -14,7 +14,7 @@ Cette documentation détaille l'implémentation de la classe `Fraction` dans le 
 ## Classe spécifiée
 [lien vers les specs](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/fraction.py)
 ## Classe implémentée
-[lien vers l implémentation](./fraction.py)
+[lien vers l implémentation](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/fraction.py)
 ## Code test
 [lien vers le code test](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/main.py)
 ## Vidéo

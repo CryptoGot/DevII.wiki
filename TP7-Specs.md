@@ -16,6 +16,6 @@ Cette documentation détaille l'implémentation de la classe `Fraction` dans le 
 ## Classe implémentée
 [lien vers l implémentation](./fraction.py)
 ## Code test
-[lien vers le code test](./fraction.py)
+[lien vers le code test](https://github.com/CryptoGot/DevII/blob/main/DevII/TP7/main.py)
 ## Vidéo
 [lien vers la vidéo démonstration](./fraction.py)
